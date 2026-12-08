@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:58:19+00:00",
+  "generated_at": "2026-12-08T06:21:03+00:00",
   "data_source": "mlb-stats-api+bref",
   "scope": "league_trades",
   "season_range": [
@@ -7,7 +7,7 @@
     2026
   ],
   "as_of": "2026-08-07",
-  "fetched_through": "2026-12-07",
+  "fetched_through": "2026-12-08",
   "dollars_per_war": 8000000,
   "team_count": 30,
   "move_count": 5889,
@@ -16,7 +16,7 @@
     "trades": 5889,
     "matched_departures": 6163,
     "unmatched_departures": 15,
-    "unmatched_war": 4.37,
+    "unmatched_war": -0.43,
     "league_net": 31.76,
     "credited": 4814.15,
     "residual_share": 0.0066
@@ -699,7 +699,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2026-11-30",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired Jos\u00e9 Caballero; sent Michael Rucker, Nathan Taylor",
+      "summary": "Trade with New York Yankees: acquired Jos\u00e9 Caballero; sent Nathan Taylor, Michael Rucker",
       "players_acquired": [
         {
           "mlbam_id": 676609,
@@ -712,20 +712,20 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 621074,
-          "name": "Michael Rucker",
-          "war_prior": -0.45,
-          "war_after_move": 0.0,
-          "war_during": -0.45,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
           "mlbam_id": 824720,
           "name": "Nathan Taylor",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 621074,
+          "name": "Michael Rucker",
+          "war_prior": -0.45,
+          "war_after_move": 0.0,
+          "war_during": -0.45,
           "war_after_exit": 0.0,
           "war_charged": 0.0
         }
@@ -1693,8 +1693,16 @@
       "team_name": "Seattle Mariners",
       "move_date": "2026-11-18",
       "move_type": "Trade",
-      "summary": "Trade with Kansas City Royals: acquired Maikel Garcia, James McArthur, L.P. Langevin; sent Jos\u00e9 A. Ferrer, Logan Evans, Bryce Miller",
+      "summary": "Trade with Kansas City Royals: acquired L.P. Langevin, Maikel Garcia, James McArthur; sent Logan Evans, Bryce Miller, Jos\u00e9 A. Ferrer",
       "players_acquired": [
+        {
+          "mlbam_id": 692137,
+          "name": "L.P. Langevin",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
+        },
         {
           "mlbam_id": 672580,
           "name": "Maikel Garcia",
@@ -1710,26 +1718,9 @@
           "war_after_move": 0.0,
           "war_during": 0.0,
           "war_after_exit": 0.0
-        },
-        {
-          "mlbam_id": 692137,
-          "name": "L.P. Langevin",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 678606,
-          "name": "Jos\u00e9 A. Ferrer",
-          "war_prior": 0.16,
-          "war_after_move": 0.0,
-          "war_during": 0.16,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
         {
           "mlbam_id": 688138,
           "name": "Logan Evans",
@@ -1745,6 +1736,15 @@
           "war_prior": 5.11,
           "war_after_move": 0.0,
           "war_during": 5.11,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 678606,
+          "name": "Jos\u00e9 A. Ferrer",
+          "war_prior": 0.16,
+          "war_after_move": 0.0,
+          "war_during": 0.16,
           "war_after_exit": 0.0,
           "war_charged": 0.0
         }
@@ -5183,7 +5183,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2026-08-03",
       "move_type": "Trade",
-      "summary": "Trade with Baltimore Orioles: acquired Taylor Ward; sent Harrison Kreiling, Brock Moore, Alex Hoppe",
+      "summary": "Trade with Baltimore Orioles: acquired Taylor Ward; sent Brock Moore, Harrison Kreiling, Alex Hoppe",
       "players_acquired": [
         {
           "mlbam_id": 621493,
@@ -5196,8 +5196,8 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 801653,
-          "name": "Harrison Kreiling",
+          "mlbam_id": 822160,
+          "name": "Brock Moore",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -5205,8 +5205,8 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 822160,
-          "name": "Brock Moore",
+          "mlbam_id": 801653,
+          "name": "Harrison Kreiling",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -7408,8 +7408,16 @@
       "team_name": "Seattle Mariners",
       "move_date": "2026-08-02",
       "move_type": "Trade",
-      "summary": "Trade with Chicago White Sox: acquired Nolan Jones, Boston Smith, Seranthony Dom\u00ednguez; sent Luis Castillo",
+      "summary": "Trade with Chicago White Sox: acquired Seranthony Dom\u00ednguez, Nolan Jones, Boston Smith; sent Luis Castillo",
       "players_acquired": [
+        {
+          "mlbam_id": 622554,
+          "name": "Seranthony Dom\u00ednguez",
+          "war_prior": 4.69,
+          "war_after_move": 0.58,
+          "war_during": 0.58,
+          "war_after_exit": 0.0
+        },
         {
           "mlbam_id": 666134,
           "name": "Nolan Jones",
@@ -7424,14 +7432,6 @@
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
-        {
-          "mlbam_id": 622554,
-          "name": "Seranthony Dom\u00ednguez",
-          "war_prior": 4.69,
-          "war_after_move": 0.58,
-          "war_during": 0.58,
           "war_after_exit": 0.0
         }
       ],
@@ -52158,16 +52158,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2024-07-29",
       "move_type": "Trade",
-      "summary": "Trade with Cincinnati Reds: acquired Andruw Salcedo, Justin Turner; sent Ty France, RJ Schreck",
+      "summary": "Trade with Toronto Blue Jays: acquired Justin Turner, Andruw Salcedo; sent RJ Schreck, Ty France",
       "players_acquired": [
-        {
-          "mlbam_id": 691402,
-          "name": "Andruw Salcedo",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 457759,
           "name": "Justin Turner",
@@ -52175,18 +52167,17 @@
           "war_after_move": 1.12,
           "war_during": 1.12,
           "war_after_exit": -0.09
+        },
+        {
+          "mlbam_id": 691402,
+          "name": "Andruw Salcedo",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 664034,
-          "name": "Ty France",
-          "war_prior": 8.48,
-          "war_after_move": -0.4,
-          "war_during": 8.48,
-          "war_after_exit": -0.4,
-          "war_charged": -0.4
-        },
         {
           "mlbam_id": 702302,
           "name": "RJ Schreck",
@@ -52195,6 +52186,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 664034,
+          "name": "Ty France",
+          "war_prior": 8.48,
+          "war_after_move": 0.22,
+          "war_during": 8.48,
+          "war_after_exit": 0.22,
+          "war_charged": -0.4
         }
       ],
       "salary_paid": null,
@@ -52208,11 +52208,11 @@
       "war_prior_sent": 8.48,
       "war_after_exit_acquired": -0.09,
       "salary_source": null,
-      "counterparty": "Cincinnati Reds",
-      "counterparty_id": 113,
+      "counterparty": "Toronto Blue Jays",
+      "counterparty_id": 141,
       "acquisition_channel": "trade",
-      "deal_archetype": "deadline_add_hit",
-      "talent_grade": 1.52,
+      "deal_archetype": "deadline_add",
+      "talent_grade": 0.9,
       "talent_per_control_year": null,
       "ledger_grade": null,
       "control_years_remaining": null,
@@ -54218,16 +54218,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2024-07-26",
       "move_type": "Trade",
-      "summary": "Trade with Toronto Blue Jays: acquired Yimi Garc\u00eda, Randy Arozarena, Rhylan Thomas; sent Aidan Smith, Brody Hopkins, Jacob Sharp, Jonatan Clase, Ryne Stanek",
+      "summary": "Trade with Tampa Bay Rays: acquired Randy Arozarena, Yimi Garc\u00eda, Rhylan Thomas; sent Brody Hopkins, Aidan Smith, Jacob Sharp, Jonatan Clase, Ryne Stanek",
       "players_acquired": [
-        {
-          "mlbam_id": 554340,
-          "name": "Yimi Garc\u00eda",
-          "war_prior": 2.24,
-          "war_after_move": -0.22,
-          "war_during": -0.22,
-          "war_after_exit": 0.11
-        },
         {
           "mlbam_id": 668227,
           "name": "Randy Arozarena",
@@ -54235,6 +54227,14 @@
           "war_after_move": 10.54,
           "war_during": 10.54,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 554340,
+          "name": "Yimi Garc\u00eda",
+          "war_prior": 2.24,
+          "war_after_move": -0.22,
+          "war_during": -0.22,
+          "war_after_exit": 0.11
         },
         {
           "mlbam_id": 689041,
@@ -54247,6 +54247,15 @@
       ],
       "players_sent_away": [
         {
+          "mlbam_id": 811315,
+          "name": "Brody Hopkins",
+          "war_prior": 0.0,
+          "war_after_move": -0.02,
+          "war_during": 0.0,
+          "war_after_exit": -0.02,
+          "war_charged": -0.02
+        },
+        {
           "mlbam_id": 806223,
           "name": "Aidan Smith",
           "war_prior": 0.0,
@@ -54254,15 +54263,6 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
-        },
-        {
-          "mlbam_id": 811315,
-          "name": "Brody Hopkins",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": -0.02
         },
         {
           "mlbam_id": 814435,
@@ -54277,9 +54277,9 @@
           "mlbam_id": 682729,
           "name": "Jonatan Clase",
           "war_prior": 0.0,
-          "war_after_move": 0.32,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 0.32,
+          "war_after_exit": 0.0,
           "war_charged": 0.32
         },
         {
@@ -54303,11 +54303,11 @@
       "war_prior_sent": 0.0,
       "war_after_exit_acquired": 0.11,
       "salary_source": "bref",
-      "counterparty": "Toronto Blue Jays",
-      "counterparty_id": 141,
+      "counterparty": "Tampa Bay Rays",
+      "counterparty_id": 139,
       "acquisition_channel": "trade",
       "deal_archetype": "prospect_or_talent_haul",
-      "talent_grade": 10.01,
+      "talent_grade": 10.35,
       "talent_per_control_year": null,
       "ledger_grade": 55690000.0,
       "control_years_remaining": null,
@@ -65690,7 +65690,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2024-02-03",
       "move_type": "Trade",
-      "summary": "Trade with Chicago White Sox: acquired Gregory Santos; sent Zach DeLoach, Prelander Berroa",
+      "summary": "Trade with Chicago White Sox: acquired Gregory Santos; sent Prelander Berroa, Zach DeLoach",
       "players_acquired": [
         {
           "mlbam_id": 666619,
@@ -65703,15 +65703,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 676113,
-          "name": "Zach DeLoach",
-          "war_prior": 0.0,
-          "war_after_move": -0.11,
-          "war_during": 0.0,
-          "war_after_exit": -0.11,
-          "war_charged": -0.11
-        },
-        {
           "mlbam_id": 672860,
           "name": "Prelander Berroa",
           "war_prior": 0.12,
@@ -65719,6 +65710,15 @@
           "war_during": 0.12,
           "war_after_exit": 0.45,
           "war_charged": 0.45
+        },
+        {
+          "mlbam_id": 676113,
+          "name": "Zach DeLoach",
+          "war_prior": 0.0,
+          "war_after_move": -0.11,
+          "war_during": 0.0,
+          "war_after_exit": -0.11,
+          "war_charged": -0.11
         }
       ],
       "salary_paid": 750000.0,
@@ -66404,7 +66404,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2024-01-29",
       "move_type": "Trade",
-      "summary": "Trade with Minnesota Twins: acquired Jorge Polanco; sent Gabriel Gonzalez, Justin Topa, Darren Bowen, Anthony DeSclafani",
+      "summary": "Trade with Minnesota Twins: acquired Jorge Polanco; sent Justin Topa, Gabriel Gonzalez, Darren Bowen, Anthony DeSclafani",
       "players_acquired": [
         {
           "mlbam_id": 593871,
@@ -66417,15 +66417,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 694224,
-          "name": "Gabriel Gonzalez",
-          "war_prior": 0.0,
-          "war_after_move": 0.11,
-          "war_during": 0.0,
-          "war_after_exit": 0.11,
-          "war_charged": 0.11
-        },
-        {
           "mlbam_id": 623437,
           "name": "Justin Topa",
           "war_prior": 1.55,
@@ -66433,6 +66424,15 @@
           "war_during": 1.55,
           "war_after_exit": -0.14,
           "war_charged": -0.14
+        },
+        {
+          "mlbam_id": 694224,
+          "name": "Gabriel Gonzalez",
+          "war_prior": 0.0,
+          "war_after_move": 0.11,
+          "war_during": 0.0,
+          "war_after_exit": 0.11,
+          "war_charged": 0.11
         },
         {
           "mlbam_id": 804539,
@@ -67190,7 +67190,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2024-01-05",
       "move_type": "Trade",
-      "summary": "Trade with Tampa Bay Rays: acquired Luke Raley, Mitch Haniger, Anthony DeSclafani; sent Robbie Ray, Jos\u00e9 Caballero",
+      "summary": "Trade with Tampa Bay Rays: acquired Luke Raley, Mitch Haniger, Anthony DeSclafani; sent Jos\u00e9 Caballero, Robbie Ray",
       "players_acquired": [
         {
           "mlbam_id": 670042,
@@ -67219,15 +67219,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 592662,
-          "name": "Robbie Ray",
-          "war_prior": 1.8,
-          "war_after_move": 0.0,
-          "war_during": 1.8,
-          "war_after_exit": 0.0,
-          "war_charged": 5.12
-        },
-        {
           "mlbam_id": 676609,
           "name": "Jos\u00e9 Caballero",
           "war_prior": 2.47,
@@ -67235,6 +67226,15 @@
           "war_during": 2.47,
           "war_after_exit": 3.17,
           "war_charged": 3.17
+        },
+        {
+          "mlbam_id": 592662,
+          "name": "Robbie Ray",
+          "war_prior": 1.8,
+          "war_after_move": 0.0,
+          "war_during": 1.8,
+          "war_after_exit": 0.0,
+          "war_charged": 5.12
         }
       ],
       "salary_paid": 2804200.0,
@@ -70024,16 +70024,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2023-12-03",
       "move_type": "Trade",
-      "summary": "Trade with Atlanta Braves: acquired Jackson Kowar, Cole Phillips; sent Jarred Kelenic, Marco Gonzales, Evan White",
+      "summary": "Trade with Atlanta Braves: acquired Cole Phillips, Jackson Kowar; sent Evan White, Jarred Kelenic, Marco Gonzales",
       "players_acquired": [
-        {
-          "mlbam_id": 663804,
-          "name": "Jackson Kowar",
-          "war_prior": -2.59,
-          "war_after_move": 0.09,
-          "war_during": 0.09,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 702551,
           "name": "Cole Phillips",
@@ -70041,9 +70033,26 @@
           "war_after_move": 0.0,
           "war_during": 0.0,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 663804,
+          "name": "Jackson Kowar",
+          "war_prior": -2.59,
+          "war_after_move": 0.09,
+          "war_during": 0.09,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
+        {
+          "mlbam_id": 657108,
+          "name": "Evan White",
+          "war_prior": -0.67,
+          "war_after_move": 0.0,
+          "war_during": -0.67,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
+        },
         {
           "mlbam_id": 672284,
           "name": "Jarred Kelenic",
@@ -70059,15 +70068,6 @@
           "war_prior": 8.47,
           "war_after_move": 0.0,
           "war_during": 8.47,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
-          "mlbam_id": 657108,
-          "name": "Evan White",
-          "war_prior": -0.67,
-          "war_after_move": 0.0,
-          "war_during": -0.67,
           "war_after_exit": 0.0,
           "war_charged": 0.0
         }
@@ -70104,22 +70104,22 @@
       "team_name": "Seattle Mariners",
       "move_date": "2023-11-22",
       "move_type": "Trade",
-      "summary": "Trade with Arizona Diamondbacks: acquired Seby Zavala, Carlos Vargas; sent Eugenio Su\u00e1rez",
+      "summary": "Trade with Arizona Diamondbacks: acquired Carlos Vargas, Seby Zavala; sent Eugenio Su\u00e1rez",
       "players_acquired": [
-        {
-          "mlbam_id": 664874,
-          "name": "Seby Zavala",
-          "war_prior": 0.32,
-          "war_after_move": -0.3,
-          "war_during": -0.3,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 672841,
           "name": "Carlos Vargas",
           "war_prior": 0.0,
           "war_after_move": -0.08,
           "war_during": -0.08,
+          "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 664874,
+          "name": "Seby Zavala",
+          "war_prior": 0.32,
+          "war_after_move": -0.3,
+          "war_during": -0.3,
           "war_after_exit": 0.0
         }
       ],
@@ -74671,7 +74671,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2023-07-31",
       "move_type": "Trade",
-      "summary": "Trade with Arizona Diamondbacks: acquired Dominic Canzone, Josh Rojas, Ryan Bliss; sent AJ Pollock, Mark Mathias, Paul Sewald",
+      "summary": "Trade with San Francisco Giants: acquired Dominic Canzone, Ryan Bliss, Josh Rojas; sent AJ Pollock, Paul Sewald, Mark Mathias",
       "players_acquired": [
         {
           "mlbam_id": 686527,
@@ -74682,20 +74682,20 @@
           "war_after_exit": 0.0
         },
         {
-          "mlbam_id": 668942,
-          "name": "Josh Rojas",
-          "war_prior": 3.55,
-          "war_after_move": 2.91,
-          "war_during": 2.91,
-          "war_after_exit": -0.84
-        },
-        {
           "mlbam_id": 669208,
           "name": "Ryan Bliss",
           "war_prior": 0.0,
           "war_after_move": 0.15,
           "war_during": 0.15,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 668942,
+          "name": "Josh Rojas",
+          "war_prior": 3.55,
+          "war_after_move": 2.91,
+          "war_during": 2.91,
+          "war_after_exit": -0.84
         }
       ],
       "players_sent_away": [
@@ -74703,28 +74703,28 @@
           "mlbam_id": 572041,
           "name": "AJ Pollock",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": -0.26,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
+          "war_after_exit": -0.26,
           "war_charged": -0.26
-        },
-        {
-          "mlbam_id": 664029,
-          "name": "Mark Mathias",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": -0.08
         },
         {
           "mlbam_id": 623149,
           "name": "Paul Sewald",
           "war_prior": 3.13,
-          "war_after_move": -0.6,
+          "war_after_move": 0.0,
           "war_during": 3.13,
-          "war_after_exit": -0.6,
+          "war_after_exit": 0.0,
           "war_charged": -0.6
+        },
+        {
+          "mlbam_id": 664029,
+          "name": "Mark Mathias",
+          "war_prior": 0.0,
+          "war_after_move": -0.08,
+          "war_during": 0.0,
+          "war_after_exit": -0.08,
+          "war_charged": -0.08
         }
       ],
       "salary_paid": 7683700.0,
@@ -74738,11 +74738,11 @@
       "war_prior_sent": 3.13,
       "war_after_exit_acquired": -0.84,
       "salary_source": "bref",
-      "counterparty": "Arizona Diamondbacks",
-      "counterparty_id": 109,
+      "counterparty": "San Francisco Giants",
+      "counterparty_id": 137,
       "acquisition_channel": "trade",
       "deal_archetype": "prospect_or_talent_haul",
-      "talent_grade": 8.21,
+      "talent_grade": 7.95,
       "talent_per_control_year": null,
       "ledger_grade": 53196300.0,
       "control_years_remaining": null,
@@ -78255,7 +78255,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2023-07-03",
       "move_type": "Trade",
-      "summary": "Trade with New York Mets: acquired Zach Muckenhirn; sent Chris Flexen, Trevor Gott",
+      "summary": "Trade with New York Mets: acquired Zach Muckenhirn; sent Trevor Gott, Chris Flexen",
       "players_acquired": [
         {
           "mlbam_id": 669105,
@@ -78268,15 +78268,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 623167,
-          "name": "Chris Flexen",
-          "war_prior": 4.6,
-          "war_after_move": 0.0,
-          "war_during": 4.6,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
           "mlbam_id": 641627,
           "name": "Trevor Gott",
           "war_prior": 0.0,
@@ -78284,6 +78275,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.13,
           "war_charged": 0.13
+        },
+        {
+          "mlbam_id": 623167,
+          "name": "Chris Flexen",
+          "war_prior": 4.6,
+          "war_after_move": 0.0,
+          "war_during": 4.6,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": null,
@@ -89333,7 +89333,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2022-12-02",
       "move_type": "Trade",
-      "summary": "Trade with Milwaukee Brewers: acquired Kolten Wong; sent Abraham Toro, Jesse Winker",
+      "summary": "Trade with Milwaukee Brewers: acquired Kolten Wong; sent Jesse Winker, Abraham Toro",
       "players_acquired": [
         {
           "mlbam_id": 543939,
@@ -89346,15 +89346,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 647351,
-          "name": "Abraham Toro",
-          "war_prior": 0.09,
-          "war_after_move": 0.28,
-          "war_during": 0.09,
-          "war_after_exit": 0.28,
-          "war_charged": 0.28
-        },
-        {
           "mlbam_id": 608385,
           "name": "Jesse Winker",
           "war_prior": -0.12,
@@ -89362,6 +89353,15 @@
           "war_during": -0.12,
           "war_after_exit": -0.72,
           "war_charged": -0.72
+        },
+        {
+          "mlbam_id": 647351,
+          "name": "Abraham Toro",
+          "war_prior": 0.09,
+          "war_after_move": 0.28,
+          "war_during": 0.09,
+          "war_after_exit": 0.28,
+          "war_charged": 0.28
         }
       ],
       "salary_paid": 10000000.0,
@@ -90280,7 +90280,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2022-11-16",
       "move_type": "Trade",
-      "summary": "Trade with Toronto Blue Jays: acquired Teoscar Hern\u00e1ndez; sent Adam Macko, Erik Swanson",
+      "summary": "Trade with Toronto Blue Jays: acquired Teoscar Hern\u00e1ndez; sent Erik Swanson, Adam Macko",
       "players_acquired": [
         {
           "mlbam_id": 606192,
@@ -90293,15 +90293,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 671936,
-          "name": "Adam Macko",
-          "war_prior": 0.0,
-          "war_after_move": -0.01,
-          "war_during": 0.0,
-          "war_after_exit": -0.01,
-          "war_charged": -0.01
-        },
-        {
           "mlbam_id": 657024,
           "name": "Erik Swanson",
           "war_prior": 0.9,
@@ -90309,6 +90300,15 @@
           "war_during": 0.9,
           "war_after_exit": 0.78,
           "war_charged": 0.78
+        },
+        {
+          "mlbam_id": 671936,
+          "name": "Adam Macko",
+          "war_prior": 0.0,
+          "war_after_move": -0.01,
+          "war_during": 0.0,
+          "war_after_exit": -0.01,
+          "war_charged": -0.01
         }
       ],
       "salary_paid": 14000000.0,
@@ -93560,8 +93560,16 @@
       "team_name": "Seattle Mariners",
       "move_date": "2022-08-02",
       "move_type": "Trade",
-      "summary": "Trade with San Francisco Giants: acquired Matthew Boyd, Curt Casali, Jake Lamb; sent Michael Stryffeler, Andy Thomas",
+      "summary": "Trade with Los Angeles Dodgers: acquired Jake Lamb, Matthew Boyd, Curt Casali; sent Andy Thomas, Michael Stryffeler",
       "players_acquired": [
+        {
+          "mlbam_id": 571875,
+          "name": "Jake Lamb",
+          "war_prior": 7.42,
+          "war_after_move": -0.33,
+          "war_during": -0.33,
+          "war_after_exit": 0.1
+        },
         {
           "mlbam_id": 571510,
           "name": "Matthew Boyd",
@@ -93577,20 +93585,12 @@
           "war_after_move": 0.21,
           "war_during": 0.21,
           "war_after_exit": 0.33
-        },
-        {
-          "mlbam_id": 571875,
-          "name": "Jake Lamb",
-          "war_prior": 7.42,
-          "war_after_move": -0.33,
-          "war_during": -0.33,
-          "war_after_exit": 0.1
         }
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 691068,
-          "name": "Michael Stryffeler",
+          "mlbam_id": 673990,
+          "name": "Andy Thomas",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -93598,8 +93598,8 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 673990,
-          "name": "Andy Thomas",
+          "mlbam_id": 691068,
+          "name": "Michael Stryffeler",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -93618,8 +93618,8 @@
       "war_prior_sent": 0.0,
       "war_after_exit_acquired": 4.53,
       "salary_source": null,
-      "counterparty": "San Francisco Giants",
-      "counterparty_id": 137,
+      "counterparty": "Los Angeles Dodgers",
+      "counterparty_id": 119,
       "acquisition_channel": "trade",
       "deal_archetype": "deadline_add",
       "talent_grade": 0.31,
@@ -96461,7 +96461,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2022-07-30",
       "move_type": "Trade",
-      "summary": "Trade with Cincinnati Reds: acquired Luis Castillo; sent Edwin Arroyo, Andrew Moore, Levi Stoudt, Noelvi Marte",
+      "summary": "Trade with Cincinnati Reds: acquired Luis Castillo; sent Andrew Moore, Noelvi Marte, Levi Stoudt, Edwin Arroyo",
       "players_acquired": [
         {
           "mlbam_id": 622491,
@@ -96474,15 +96474,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 695490,
-          "name": "Edwin Arroyo",
-          "war_prior": 0.0,
-          "war_after_move": -0.73,
-          "war_during": 0.0,
-          "war_after_exit": -0.73,
-          "war_charged": -0.73
-        },
-        {
           "mlbam_id": 681097,
           "name": "Andrew Moore",
           "war_prior": 0.0,
@@ -96490,6 +96481,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 682622,
+          "name": "Noelvi Marte",
+          "war_prior": 0.0,
+          "war_after_move": -1.0,
+          "war_during": 0.0,
+          "war_after_exit": -1.0,
+          "war_charged": -1.0
         },
         {
           "mlbam_id": 686651,
@@ -96501,13 +96501,13 @@
           "war_charged": -0.27
         },
         {
-          "mlbam_id": 682622,
-          "name": "Noelvi Marte",
+          "mlbam_id": 695490,
+          "name": "Edwin Arroyo",
           "war_prior": 0.0,
-          "war_after_move": -1.0,
+          "war_after_move": -0.73,
           "war_during": 0.0,
-          "war_after_exit": -1.0,
-          "war_charged": -1.0
+          "war_after_exit": -0.73,
+          "war_charged": -0.73
         }
       ],
       "salary_paid": 83850000.0,
@@ -106644,16 +106644,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2022-03-14",
       "move_type": "Trade",
-      "summary": "Trade with Cincinnati Reds: acquired Jesse Winker, Eugenio Su\u00e1rez; sent Justin Dunn, Brandon Williamson, Jake Fraley",
+      "summary": "Trade with Cincinnati Reds: acquired Eugenio Su\u00e1rez, Jesse Winker; sent Justin Dunn, Jake Fraley, Brandon Williamson",
       "players_acquired": [
-        {
-          "mlbam_id": 608385,
-          "name": "Jesse Winker",
-          "war_prior": 5.3,
-          "war_after_move": -0.12,
-          "war_during": -0.12,
-          "war_after_exit": 1.18
-        },
         {
           "mlbam_id": 553993,
           "name": "Eugenio Su\u00e1rez",
@@ -106661,6 +106653,14 @@
           "war_after_move": 6.71,
           "war_during": 6.71,
           "war_after_exit": 0.56
+        },
+        {
+          "mlbam_id": 608385,
+          "name": "Jesse Winker",
+          "war_prior": 5.3,
+          "war_after_move": -0.12,
+          "war_during": -0.12,
+          "war_after_exit": 1.18
         }
       ],
       "players_sent_away": [
@@ -106674,15 +106674,6 @@
           "war_charged": -0.12
         },
         {
-          "mlbam_id": 682227,
-          "name": "Brandon Williamson",
-          "war_prior": 0.0,
-          "war_after_move": 1.76,
-          "war_during": 0.0,
-          "war_after_exit": 1.76,
-          "war_charged": 1.76
-        },
-        {
           "mlbam_id": 641584,
           "name": "Jake Fraley",
           "war_prior": 0.63,
@@ -106690,6 +106681,15 @@
           "war_during": 0.63,
           "war_after_exit": 1.98,
           "war_charged": 1.98
+        },
+        {
+          "mlbam_id": 682227,
+          "name": "Brandon Williamson",
+          "war_prior": 0.0,
+          "war_after_move": 1.76,
+          "war_during": 0.0,
+          "war_after_exit": 1.76,
+          "war_charged": 1.76
         }
       ],
       "salary_paid": 17535715.0,
@@ -114264,7 +114264,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2021-07-27",
       "move_type": "Trade",
-      "summary": "Trade with Houston Astros: acquired Joe Smith, Abraham Toro; sent Kendall Graveman, Rafael Montero",
+      "summary": "Trade with Houston Astros: acquired Joe Smith, Abraham Toro; sent Rafael Montero, Kendall Graveman",
       "players_acquired": [
         {
           "mlbam_id": 501925,
@@ -114285,15 +114285,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 608665,
-          "name": "Kendall Graveman",
-          "war_prior": -0.28,
-          "war_after_move": 1.03,
-          "war_during": -0.28,
-          "war_after_exit": 1.03,
-          "war_charged": 1.03
-        },
-        {
           "mlbam_id": 606160,
           "name": "Rafael Montero",
           "war_prior": 0.0,
@@ -114301,6 +114292,15 @@
           "war_during": 0.0,
           "war_after_exit": 1.18,
           "war_charged": 1.18
+        },
+        {
+          "mlbam_id": 608665,
+          "name": "Kendall Graveman",
+          "war_prior": -0.28,
+          "war_after_move": 1.03,
+          "war_during": -0.28,
+          "war_after_exit": 1.03,
+          "war_charged": 1.03
         }
       ],
       "salary_paid": null,
@@ -131004,7 +131004,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2020-08-31",
       "move_type": "Trade",
-      "summary": "Trade with San Diego Padres: acquired Luis Torrens, Andr\u00e9s Mu\u00f1oz, Taylor Trammell, Ty France; sent Austin Adams, Dan Altavilla, Taylor Williams, Austin Nola",
+      "summary": "Trade with San Diego Padres: acquired Luis Torrens, Taylor Trammell, Ty France, Andr\u00e9s Mu\u00f1oz; sent Dan Altavilla, Austin Adams, Taylor Williams, Austin Nola",
       "players_acquired": [
         {
           "mlbam_id": 620443,
@@ -131013,14 +131013,6 @@
           "war_after_move": 0.95,
           "war_during": 0.95,
           "war_after_exit": 3.89
-        },
-        {
-          "mlbam_id": 662253,
-          "name": "Andr\u00e9s Mu\u00f1oz",
-          "war_prior": 0.24,
-          "war_after_move": 6.68,
-          "war_during": 6.68,
-          "war_after_exit": 0.0
         },
         {
           "mlbam_id": 666211,
@@ -131037,18 +131029,17 @@
           "war_after_move": 8.25,
           "war_during": 8.25,
           "war_after_exit": 5.51
+        },
+        {
+          "mlbam_id": 662253,
+          "name": "Andr\u00e9s Mu\u00f1oz",
+          "war_prior": 0.24,
+          "war_after_move": 6.68,
+          "war_during": 6.68,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 613534,
-          "name": "Austin Adams",
-          "war_prior": 0.6,
-          "war_after_move": 0.25,
-          "war_during": 0.6,
-          "war_after_exit": 0.25,
-          "war_charged": 0.25
-        },
         {
           "mlbam_id": 656186,
           "name": "Dan Altavilla",
@@ -131057,6 +131048,15 @@
           "war_during": 0.83,
           "war_after_exit": 0.13,
           "war_charged": 0.13
+        },
+        {
+          "mlbam_id": 613534,
+          "name": "Austin Adams",
+          "war_prior": 0.6,
+          "war_after_move": 0.25,
+          "war_during": 0.6,
+          "war_after_exit": 0.25,
+          "war_charged": 0.25
         },
         {
           "mlbam_id": 592865,
@@ -142698,16 +142698,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2019-07-31",
       "move_type": "Trade",
-      "summary": "Trade with Arizona Diamondbacks: acquired Jos\u00e9 Caballero, Aaron Fletcher, Taylor Guilbeau, Elvis Alvarado; sent Hunter Strickland, Mike Leake, Roenis El\u00edas",
+      "summary": "Trade with Washington Nationals: acquired Aaron Fletcher, Taylor Guilbeau, Elvis Alvarado, Jos\u00e9 Caballero; sent Hunter Strickland, Roenis El\u00edas, Mike Leake",
       "players_acquired": [
-        {
-          "mlbam_id": 676609,
-          "name": "Jos\u00e9 Caballero",
-          "war_prior": 0.0,
-          "war_after_move": 2.47,
-          "war_during": 2.47,
-          "war_after_exit": 6.5
-        },
         {
           "mlbam_id": 667465,
           "name": "Aaron Fletcher",
@@ -142731,6 +142723,14 @@
           "war_after_move": 0.0,
           "war_during": 0.0,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 676609,
+          "name": "Jos\u00e9 Caballero",
+          "war_prior": 0.0,
+          "war_after_move": 2.47,
+          "war_during": 2.47,
+          "war_after_exit": 6.5
         }
       ],
       "players_sent_away": [
@@ -142738,28 +142738,28 @@
           "mlbam_id": 519326,
           "name": "Hunter Strickland",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": -0.02,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
+          "war_after_exit": -0.02,
           "war_charged": -0.02
-        },
-        {
-          "mlbam_id": 502190,
-          "name": "Mike Leake",
-          "war_prior": 2.4,
-          "war_after_move": -0.52,
-          "war_during": 2.4,
-          "war_after_exit": -0.52,
-          "war_charged": -0.52
         },
         {
           "mlbam_id": 606273,
           "name": "Roenis El\u00edas",
           "war_prior": 2.88,
-          "war_after_move": 0.0,
+          "war_after_move": -0.29,
           "war_during": 2.88,
-          "war_after_exit": 0.0,
+          "war_after_exit": -0.29,
           "war_charged": -0.29
+        },
+        {
+          "mlbam_id": 502190,
+          "name": "Mike Leake",
+          "war_prior": 2.4,
+          "war_after_move": 0.0,
+          "war_during": 2.4,
+          "war_after_exit": 0.0,
+          "war_charged": -0.52
         }
       ],
       "salary_paid": null,
@@ -142773,11 +142773,11 @@
       "war_prior_sent": 5.28,
       "war_after_exit_acquired": 6.31,
       "salary_source": null,
-      "counterparty": "Arizona Diamondbacks",
-      "counterparty_id": 109,
+      "counterparty": "Washington Nationals",
+      "counterparty_id": 120,
       "acquisition_channel": "trade",
       "deal_archetype": "deadline_add_hit",
-      "talent_grade": 3.02,
+      "talent_grade": 2.81,
       "talent_per_control_year": null,
       "ledger_grade": null,
       "control_years_remaining": null,
@@ -149107,16 +149107,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2019-05-20",
       "move_type": "Trade",
-      "summary": "Trade with Atlanta Braves: acquired Arodys Vizca\u00edno, Jesse Biddle; sent Anthony Swarzak",
+      "summary": "Trade with Atlanta Braves: acquired Jesse Biddle, Arodys Vizca\u00edno; sent Anthony Swarzak",
       "players_acquired": [
-        {
-          "mlbam_id": 527055,
-          "name": "Arodys Vizca\u00edno",
-          "war_prior": 3.55,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 592145,
           "name": "Jesse Biddle",
@@ -149124,6 +149116,14 @@
           "war_after_move": -0.55,
           "war_during": -0.55,
           "war_after_exit": -0.18
+        },
+        {
+          "mlbam_id": 527055,
+          "name": "Arodys Vizca\u00edno",
+          "war_prior": 3.55,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
@@ -155614,7 +155614,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2018-12-21",
       "move_type": "Trade",
-      "summary": "Trade with Milwaukee Brewers: acquired Domingo Santana; sent Ben Gamel, Noah Zavolas",
+      "summary": "Trade with Milwaukee Brewers: acquired Domingo Santana; sent Noah Zavolas, Ben Gamel",
       "players_acquired": [
         {
           "mlbam_id": 570267,
@@ -155627,15 +155627,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 592325,
-          "name": "Ben Gamel",
-          "war_prior": 1.43,
-          "war_after_move": 0.22,
-          "war_during": 1.43,
-          "war_after_exit": 0.22,
-          "war_charged": 0.22
-        },
-        {
           "mlbam_id": 681928,
           "name": "Noah Zavolas",
           "war_prior": 0.0,
@@ -155643,6 +155634,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 592325,
+          "name": "Ben Gamel",
+          "war_prior": 1.43,
+          "war_after_move": 0.22,
+          "war_during": 1.43,
+          "war_after_exit": 0.22,
+          "war_charged": 0.22
         }
       ],
       "salary_paid": 1950000.0,
@@ -157531,16 +157531,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2018-12-03",
       "move_type": "Trade",
-      "summary": "Trade with Philadelphia Phillies: acquired Carlos Santana, J.P. Crawford, Jarred Kelenic, Justin Dunn, Gerson Bautista, Anthony Swarzak, Jay Bruce; sent Edwin D\u00edaz, James Pazos, Jean Segura, Juan Nicasio, Robinson Can\u00f3",
+      "summary": "Trade with Philadelphia Phillies: acquired J.P. Crawford, Carlos Santana, Jarred Kelenic, Gerson Bautista, Justin Dunn, Anthony Swarzak, Jay Bruce; sent Edwin D\u00edaz, James Pazos, Jean Segura, Juan Nicasio, Robinson Can\u00f3",
       "players_acquired": [
-        {
-          "mlbam_id": 467793,
-          "name": "Carlos Santana",
-          "war_prior": 26.37,
-          "war_after_move": 0.48,
-          "war_during": 0.48,
-          "war_after_exit": 5.72
-        },
         {
           "mlbam_id": 641487,
           "name": "J.P. Crawford",
@@ -157548,6 +157540,14 @@
           "war_after_move": 21.73,
           "war_during": 21.73,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 467793,
+          "name": "Carlos Santana",
+          "war_prior": 26.37,
+          "war_after_move": 0.48,
+          "war_during": 0.48,
+          "war_after_exit": 5.72
         },
         {
           "mlbam_id": 672284,
@@ -157558,20 +157558,20 @@
           "war_after_exit": -0.3
         },
         {
-          "mlbam_id": 643290,
-          "name": "Justin Dunn",
-          "war_prior": 0.0,
-          "war_after_move": 1.62,
-          "war_during": 1.62,
-          "war_after_exit": -0.12
-        },
-        {
           "mlbam_id": 639373,
           "name": "Gerson Bautista",
           "war_prior": -0.29,
           "war_after_move": -0.34,
           "war_during": -0.34,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 643290,
+          "name": "Justin Dunn",
+          "war_prior": 0.0,
+          "war_after_move": 1.62,
+          "war_during": 1.62,
+          "war_after_exit": -0.12
         },
         {
           "mlbam_id": 461872,
@@ -159306,16 +159306,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2018-11-19",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired Dom Thompson-Williams, Erik Swanson, Justus Sheffield; sent James Paxton",
+      "summary": "Trade with New York Yankees: acquired Erik Swanson, Dom Thompson-Williams, Justus Sheffield; sent James Paxton",
       "players_acquired": [
-        {
-          "mlbam_id": 657779,
-          "name": "Dom Thompson-Williams",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 657024,
           "name": "Erik Swanson",
@@ -159323,6 +159315,14 @@
           "war_after_move": 0.9,
           "war_during": 0.9,
           "war_after_exit": 0.78
+        },
+        {
+          "mlbam_id": 657779,
+          "name": "Dom Thompson-Williams",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         },
         {
           "mlbam_id": 656954,
@@ -159776,7 +159776,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2018-11-08",
       "move_type": "Trade",
-      "summary": "Trade with Tampa Bay Rays: acquired Mallex Smith, Jake Fraley; sent Michael Plassmeyer, Guillermo Heredia, Mike Zunino",
+      "summary": "Trade with Tampa Bay Rays: acquired Mallex Smith, Jake Fraley; sent Guillermo Heredia, Michael Plassmeyer, Mike Zunino",
       "players_acquired": [
         {
           "mlbam_id": 605480,
@@ -159797,15 +159797,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 674681,
-          "name": "Michael Plassmeyer",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
           "mlbam_id": 628338,
           "name": "Guillermo Heredia",
           "war_prior": 2.43,
@@ -159813,6 +159804,15 @@
           "war_during": 2.43,
           "war_after_exit": 0.23,
           "war_charged": 0.23
+        },
+        {
+          "mlbam_id": 674681,
+          "name": "Michael Plassmeyer",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         },
         {
           "mlbam_id": 572287,
@@ -166322,16 +166322,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2018-07-30",
       "move_type": "Trade",
-      "summary": "Trade with Minnesota Twins: acquired Zach Duke, Adam Warren; sent Chase De Jong, Ryan Costello",
+      "summary": "Trade with New York Yankees: acquired Adam Warren, Zach Duke; sent Ryan Costello, Chase De Jong",
       "players_acquired": [
-        {
-          "mlbam_id": 435043,
-          "name": "Zach Duke",
-          "war_prior": 12.1,
-          "war_after_move": -0.04,
-          "war_during": -0.04,
-          "war_after_exit": 0.09
-        },
         {
           "mlbam_id": 476589,
           "name": "Adam Warren",
@@ -166339,18 +166331,17 @@
           "war_after_move": 0.34,
           "war_during": 0.34,
           "war_after_exit": -0.19
+        },
+        {
+          "mlbam_id": 435043,
+          "name": "Zach Duke",
+          "war_prior": 12.1,
+          "war_after_move": -0.04,
+          "war_during": -0.04,
+          "war_after_exit": 0.09
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 608328,
-          "name": "Chase De Jong",
-          "war_prior": -0.36,
-          "war_after_move": 0.02,
-          "war_during": -0.36,
-          "war_after_exit": 0.02,
-          "war_charged": 0.02
-        },
         {
           "mlbam_id": 676940,
           "name": "Ryan Costello",
@@ -166359,6 +166350,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 608328,
+          "name": "Chase De Jong",
+          "war_prior": -0.36,
+          "war_after_move": 0.0,
+          "war_during": -0.36,
+          "war_after_exit": 0.0,
+          "war_charged": 0.02
         }
       ],
       "salary_paid": null,
@@ -166372,11 +166372,11 @@
       "war_prior_sent": -0.36,
       "war_after_exit_acquired": -0.1,
       "salary_source": null,
-      "counterparty": "Minnesota Twins",
-      "counterparty_id": 142,
+      "counterparty": "New York Yankees",
+      "counterparty_id": 147,
       "acquisition_channel": "trade",
       "deal_archetype": "deadline_add",
-      "talent_grade": 0.28,
+      "talent_grade": 0.3,
       "talent_per_control_year": null,
       "ledger_grade": null,
       "control_years_remaining": null,
@@ -181349,7 +181349,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-12-07",
       "move_type": "Trade",
-      "summary": "Trade with Miami Marlins: acquired Dee Strange-Gordon; sent Robert Dugger, Chris Torres, Nick Neidert",
+      "summary": "Trade with Miami Marlins: acquired Dee Strange-Gordon; sent Robert Dugger, Nick Neidert, Chris Torres",
       "players_acquired": [
         {
           "mlbam_id": 543829,
@@ -181371,15 +181371,6 @@
           "war_charged": -1.13
         },
         {
-          "mlbam_id": 660618,
-          "name": "Chris Torres",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
           "mlbam_id": 663734,
           "name": "Nick Neidert",
           "war_prior": 0.0,
@@ -181387,6 +181378,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.42,
           "war_charged": 0.42
+        },
+        {
+          "mlbam_id": 660618,
+          "name": "Chris Torres",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": 37900000.0,
@@ -182520,7 +182520,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-11-18",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired Nick Rumbelow; sent JP Sears, Juan Then",
+      "summary": "Trade with New York Yankees: acquired Nick Rumbelow; sent Juan Then, JP Sears",
       "players_acquired": [
         {
           "mlbam_id": 592705,
@@ -182533,15 +182533,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 676664,
-          "name": "JP Sears",
-          "war_prior": 0.0,
-          "war_after_move": 0.56,
-          "war_during": 0.0,
-          "war_after_exit": 0.56,
-          "war_charged": 0.56
-        },
-        {
           "mlbam_id": 672730,
           "name": "Juan Then",
           "war_prior": 0.0,
@@ -182549,6 +182540,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 676664,
+          "name": "JP Sears",
+          "war_prior": 0.0,
+          "war_after_move": 0.56,
+          "war_during": 0.0,
+          "war_after_exit": 0.56,
+          "war_charged": 0.56
         }
       ],
       "salary_paid": 559300.0,
@@ -182761,7 +182761,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-11-15",
       "move_type": "Trade",
-      "summary": "Trade with Athletics: acquired Ryon Healy; sent Alexander Campos, Emilio Pag\u00e1n",
+      "summary": "Trade with Athletics: acquired Ryon Healy; sent Emilio Pag\u00e1n, Alexander Campos",
       "players_acquired": [
         {
           "mlbam_id": 592387,
@@ -182774,15 +182774,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 672628,
-          "name": "Alexander Campos",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
           "mlbam_id": 641941,
           "name": "Emilio Pag\u00e1n",
           "war_prior": 0.67,
@@ -182790,6 +182781,15 @@
           "war_during": 0.67,
           "war_after_exit": 0.37,
           "war_charged": 0.37
+        },
+        {
+          "mlbam_id": 672628,
+          "name": "Alexander Campos",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": 579800.0,
@@ -185758,7 +185758,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-08-06",
       "move_type": "Trade",
-      "summary": "Trade with Athletics: acquired Yonder Alonso, Ryan Garton, Mike Marjama; sent Anthony Misiewicz, Luis Rengifo, Boog Powell",
+      "summary": "Trade with Athletics: acquired Yonder Alonso, Ryan Garton, Mike Marjama; sent Boog Powell, Luis Rengifo, Anthony Misiewicz",
       "players_acquired": [
         {
           "mlbam_id": 475174,
@@ -185787,13 +185787,13 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 664948,
-          "name": "Anthony Misiewicz",
+          "mlbam_id": 621471,
+          "name": "Boog Powell",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": 0.62,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
+          "war_after_exit": 0.62,
+          "war_charged": 0.62
         },
         {
           "mlbam_id": 650859,
@@ -185805,13 +185805,13 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 621471,
-          "name": "Boog Powell",
+          "mlbam_id": 664948,
+          "name": "Anthony Misiewicz",
           "war_prior": 0.0,
-          "war_after_move": 0.62,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 0.62,
-          "war_charged": 0.62
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": null,
@@ -189634,24 +189634,24 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-07-24",
       "move_type": "Trade",
-      "summary": "Trade with Chicago White Sox: sent Mark Lowe, Jean Machi",
+      "summary": "Trade with Chicago White Sox: sent Jean Machi, Mark Lowe",
       "players_acquired": [],
       "players_sent_away": [
-        {
-          "mlbam_id": 450275,
-          "name": "Mark Lowe",
-          "war_prior": 1.46,
-          "war_after_move": 0.0,
-          "war_during": 1.46,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
         {
           "mlbam_id": 466948,
           "name": "Jean Machi",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 450275,
+          "name": "Mark Lowe",
+          "war_prior": 1.46,
+          "war_after_move": 0.0,
+          "war_during": 1.46,
           "war_after_exit": 0.0,
           "war_charged": 0.0
         }
@@ -190344,7 +190344,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-07-20",
       "move_type": "Trade",
-      "summary": "Trade with Miami Marlins: acquired David Phelps; sent Brandon Miller, Brayan Hernandez, Pablo L\u00f3pez, Lukas Schiraldi",
+      "summary": "Trade with Miami Marlins: acquired David Phelps; sent Pablo L\u00f3pez, Brayan Hernandez, Brandon Miller, Lukas Schiraldi",
       "players_acquired": [
         {
           "mlbam_id": 475479,
@@ -190357,13 +190357,13 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 669732,
-          "name": "Brandon Miller",
+          "mlbam_id": 641154,
+          "name": "Pablo L\u00f3pez",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": 8.53,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
+          "war_after_exit": 8.53,
+          "war_charged": 8.53
         },
         {
           "mlbam_id": 659910,
@@ -190375,13 +190375,13 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 641154,
-          "name": "Pablo L\u00f3pez",
+          "mlbam_id": 669732,
+          "name": "Brandon Miller",
           "war_prior": 0.0,
-          "war_after_move": 8.53,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 8.53,
-          "war_charged": 8.53
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         },
         {
           "mlbam_id": 621165,
@@ -196944,7 +196944,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-03-01",
       "move_type": "Trade",
-      "summary": "Trade with Los Angeles Dodgers: acquired Chase De Jong; sent Drew Jackson, Aneurys Zabala",
+      "summary": "Trade with Los Angeles Dodgers: acquired Chase De Jong; sent Aneurys Zabala, Drew Jackson",
       "players_acquired": [
         {
           "mlbam_id": 608328,
@@ -196957,8 +196957,8 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 623515,
-          "name": "Drew Jackson",
+          "mlbam_id": 656008,
+          "name": "Aneurys Zabala",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -196966,8 +196966,8 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 656008,
-          "name": "Aneurys Zabala",
+          "mlbam_id": 623515,
+          "name": "Drew Jackson",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -199231,14 +199231,14 @@
       "team_name": "Seattle Mariners",
       "move_date": "2017-01-11",
       "move_type": "Trade",
-      "summary": "Trade with Tampa Bay Rays: acquired Drew Smyly, Mallex Smith, Shae Simmons; sent Ryan Yarbrough, Carlos Vargas, Mallex Smith, Luiz Gohara, Thomas Burrows",
+      "summary": "Trade with Atlanta Braves: acquired Shae Simmons, Mallex Smith, Drew Smyly; sent Thomas Burrows, Carlos Vargas, Ryan Yarbrough, Mallex Smith, Luiz Gohara",
       "players_acquired": [
         {
-          "mlbam_id": 592767,
-          "name": "Drew Smyly",
-          "war_prior": 9.67,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
+          "mlbam_id": 623406,
+          "name": "Shae Simmons",
+          "war_prior": 0.51,
+          "war_after_move": -0.15,
+          "war_during": -0.15,
           "war_after_exit": 0.0
         },
         {
@@ -199250,23 +199250,23 @@
           "war_after_exit": 0.0
         },
         {
-          "mlbam_id": 623406,
-          "name": "Shae Simmons",
-          "war_prior": 0.51,
-          "war_after_move": -0.15,
-          "war_during": -0.15,
+          "mlbam_id": 592767,
+          "name": "Drew Smyly",
+          "war_prior": 9.67,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
           "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 642232,
-          "name": "Ryan Yarbrough",
+          "mlbam_id": 641425,
+          "name": "Thomas Burrows",
           "war_prior": 0.0,
-          "war_after_move": 2.64,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 2.64,
-          "war_charged": 2.64
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         },
         {
           "mlbam_id": 665799,
@@ -199278,31 +199278,31 @@
           "war_charged": 0.0
         },
         {
+          "mlbam_id": 642232,
+          "name": "Ryan Yarbrough",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 2.64
+        },
+        {
           "mlbam_id": 605480,
           "name": "Mallex Smith",
           "war_prior": 0.0,
-          "war_after_move": 4.8,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 4.8,
+          "war_after_exit": 0.0,
           "war_charged": null
         },
         {
           "mlbam_id": 627894,
           "name": "Luiz Gohara",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": -0.27,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
+          "war_after_exit": -0.27,
           "war_charged": -0.27
-        },
-        {
-          "mlbam_id": 641425,
-          "name": "Thomas Burrows",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
         }
       ],
       "salary_paid": 3464600.0,
@@ -199316,11 +199316,11 @@
       "war_prior_sent": 0.0,
       "war_after_exit_acquired": 0.0,
       "salary_source": "bref",
-      "counterparty": "Tampa Bay Rays",
-      "counterparty_id": 139,
+      "counterparty": "Atlanta Braves",
+      "counterparty_id": 144,
       "acquisition_channel": "trade",
-      "deal_archetype": "talent_sold",
-      "talent_grade": -8.11,
+      "deal_archetype": "talent_swap",
+      "talent_grade": -0.4,
       "talent_per_control_year": null,
       "ledger_grade": -8824600.0,
       "control_years_remaining": null,
@@ -202021,22 +202021,22 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-11-28",
       "move_type": "Trade",
-      "summary": "Trade with Atlanta Braves: acquired Max Povse, Rob Whalen; sent Alex Jackson",
+      "summary": "Trade with Atlanta Braves: acquired Rob Whalen, Max Povse; sent Alex Jackson",
       "players_acquired": [
-        {
-          "mlbam_id": 605428,
-          "name": "Max Povse",
-          "war_prior": 0.0,
-          "war_after_move": -0.15,
-          "war_during": -0.15,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 547007,
           "name": "Rob Whalen",
           "war_prior": -0.41,
           "war_after_move": 0.18,
           "war_during": 0.18,
+          "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 605428,
+          "name": "Max Povse",
+          "war_prior": 0.0,
+          "war_after_move": -0.15,
+          "war_during": -0.15,
           "war_after_exit": 0.0
         }
       ],
@@ -202128,16 +202128,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-11-23",
       "move_type": "Trade",
-      "summary": "Trade with Arizona Diamondbacks: acquired Jean Segura, Zac Curtis, Mitch Haniger; sent Taijuan Walker, Ketel Marte",
+      "summary": "Trade with Arizona Diamondbacks: acquired Zac Curtis, Mitch Haniger, Jean Segura; sent Ketel Marte, Taijuan Walker",
       "players_acquired": [
-        {
-          "mlbam_id": 516416,
-          "name": "Jean Segura",
-          "war_prior": 12.38,
-          "war_after_move": 7.1,
-          "war_during": 7.1,
-          "war_after_exit": 6.83
-        },
         {
           "mlbam_id": 657205,
           "name": "Zac Curtis",
@@ -202153,18 +202145,17 @@
           "war_after_move": 15.09,
           "war_during": 15.09,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 516416,
+          "name": "Jean Segura",
+          "war_prior": 12.38,
+          "war_after_move": 7.1,
+          "war_during": 7.1,
+          "war_after_exit": 6.83
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 592836,
-          "name": "Taijuan Walker",
-          "war_prior": 2.59,
-          "war_after_move": 3.27,
-          "war_during": 2.59,
-          "war_after_exit": 3.27,
-          "war_charged": 3.27
-        },
         {
           "mlbam_id": 606466,
           "name": "Ketel Marte",
@@ -202173,6 +202164,15 @@
           "war_during": 2.47,
           "war_after_exit": 35.6,
           "war_charged": 35.6
+        },
+        {
+          "mlbam_id": 592836,
+          "name": "Taijuan Walker",
+          "war_prior": 2.59,
+          "war_after_move": 3.27,
+          "war_during": 2.59,
+          "war_after_exit": 3.27,
+          "war_charged": 3.27
         }
       ],
       "salary_paid": 27688100.0,
@@ -202464,7 +202464,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-11-18",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired James Pazos, Richie Shaffer, Taylor Motter; sent Zack Littell, Andrew Kittredge, Dylan Thompson, Dalton Kelly",
+      "summary": "Trade with New York Yankees: acquired James Pazos, Taylor Motter, Richie Shaffer; sent Zack Littell, Dalton Kelly, Dylan Thompson, Andrew Kittredge",
       "players_acquired": [
         {
           "mlbam_id": 572021,
@@ -202475,44 +202475,26 @@
           "war_after_exit": 0.15
         },
         {
-          "mlbam_id": 572128,
-          "name": "Richie Shaffer",
-          "war_prior": 0.08,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
-        {
           "mlbam_id": 600301,
           "name": "Taylor Motter",
           "war_prior": 0.16,
           "war_after_move": -0.65,
           "war_during": -0.65,
           "war_after_exit": -0.73
+        },
+        {
+          "mlbam_id": 572128,
+          "name": "Richie Shaffer",
+          "war_prior": 0.08,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
         {
           "mlbam_id": 641793,
           "name": "Zack Littell",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
-        {
-          "mlbam_id": 552640,
-          "name": "Andrew Kittredge",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 2.68
-        },
-        {
-          "mlbam_id": 663840,
-          "name": "Dylan Thompson",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -202527,6 +202509,24 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 663840,
+          "name": "Dylan Thompson",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 552640,
+          "name": "Andrew Kittredge",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 2.68
         }
       ],
       "salary_paid": 1610200.0,
@@ -204205,18 +204205,9 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-09-01",
       "move_type": "Trade",
-      "summary": "Trade with another club: sent Pedro Vasquez, Jake Brentz",
+      "summary": "Trade with another club: sent Jake Brentz, Pedro Vasquez",
       "players_acquired": [],
       "players_sent_away": [
-        {
-          "mlbam_id": 664275,
-          "name": "Pedro Vasquez",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
         {
           "mlbam_id": 641394,
           "name": "Jake Brentz",
@@ -204224,6 +204215,15 @@
           "war_after_move": -0.86,
           "war_during": 0.0,
           "war_after_exit": -0.86,
+          "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 664275,
+          "name": "Pedro Vasquez",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
           "war_charged": 0.0
         }
       ],
@@ -204470,7 +204470,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-08-31",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired Ben Gamel; sent Juan De Paula, Jio Orozco",
+      "summary": "Trade with New York Yankees: acquired Ben Gamel; sent Jio Orozco, Juan De Paula",
       "players_acquired": [
         {
           "mlbam_id": 592325,
@@ -204483,8 +204483,8 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 660798,
-          "name": "Juan De Paula",
+          "mlbam_id": 663463,
+          "name": "Jio Orozco",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -204492,8 +204492,8 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 663463,
-          "name": "Jio Orozco",
+          "mlbam_id": 660798,
+          "name": "Juan De Paula",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -206196,16 +206196,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2016-08-06",
       "move_type": "Trade",
-      "summary": "Trade with Pittsburgh Pirates: acquired Arquimedes Caminero, Pat Venditte",
+      "summary": "Trade with Toronto Blue Jays: acquired Pat Venditte, Arquimedes Caminero",
       "players_acquired": [
-        {
-          "mlbam_id": 491708,
-          "name": "Arquimedes Caminero",
-          "war_prior": 0.19,
-          "war_after_move": -0.38,
-          "war_during": -0.38,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 519381,
           "name": "Pat Venditte",
@@ -206213,6 +206205,14 @@
           "war_after_move": -0.15,
           "war_during": -0.15,
           "war_after_exit": 0.23
+        },
+        {
+          "mlbam_id": 491708,
+          "name": "Arquimedes Caminero",
+          "war_prior": 0.19,
+          "war_after_move": -0.38,
+          "war_during": -0.38,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [],
@@ -206227,8 +206227,8 @@
       "war_prior_sent": 0.0,
       "war_after_exit_acquired": 0.23,
       "salary_source": null,
-      "counterparty": "Pittsburgh Pirates",
-      "counterparty_id": 134,
+      "counterparty": "Toronto Blue Jays",
+      "counterparty_id": 141,
       "acquisition_channel": "trade",
       "deal_archetype": "deadline_add",
       "talent_grade": -0.53,
@@ -219204,7 +219204,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-12-09",
       "move_type": "Trade",
-      "summary": "Trade with Milwaukee Brewers: acquired Adam Lind; sent Carlos Herrera, Daniel Missaki, Freddy Peralta",
+      "summary": "Trade with Milwaukee Brewers: acquired Adam Lind; sent Freddy Peralta, Daniel Missaki, Carlos Herrera",
       "players_acquired": [
         {
           "mlbam_id": 452252,
@@ -219217,13 +219217,13 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 660667,
-          "name": "Carlos Herrera",
+          "mlbam_id": 642547,
+          "name": "Freddy Peralta",
           "war_prior": 0.0,
-          "war_after_move": 0.0,
+          "war_after_move": 14.3,
           "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
+          "war_after_exit": 14.3,
+          "war_charged": 14.3
         },
         {
           "mlbam_id": 627392,
@@ -219235,13 +219235,13 @@
           "war_charged": 0.0
         },
         {
-          "mlbam_id": 642547,
-          "name": "Freddy Peralta",
+          "mlbam_id": 660667,
+          "name": "Carlos Herrera",
           "war_prior": 0.0,
-          "war_after_move": 14.3,
+          "war_after_move": 0.0,
           "war_during": 0.0,
-          "war_after_exit": 14.3,
-          "war_charged": 14.3
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": 8000000.0,
@@ -219913,16 +219913,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-12-07",
       "move_type": "Trade",
-      "summary": "Trade with Boston Red Sox: acquired Jonathan Aro, Wade Miley; sent Roenis El\u00edas, Carson Smith",
+      "summary": "Trade with Boston Red Sox: acquired Wade Miley, Jonathan Aro; sent Roenis El\u00edas, Carson Smith",
       "players_acquired": [
-        {
-          "mlbam_id": 608167,
-          "name": "Jonathan Aro",
-          "war_prior": -0.17,
-          "war_after_move": 0.05,
-          "war_during": 0.05,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 489119,
           "name": "Wade Miley",
@@ -219930,6 +219922,14 @@
           "war_after_move": 0.41,
           "war_during": 0.41,
           "war_after_exit": 10.77
+        },
+        {
+          "mlbam_id": 608167,
+          "name": "Jonathan Aro",
+          "war_prior": -0.17,
+          "war_after_move": 0.05,
+          "war_during": 0.05,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
@@ -220286,7 +220286,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-12-02",
       "move_type": "Trade",
-      "summary": "Trade with Baltimore Orioles: acquired Steve Clevenger; sent Mark Trumbo, C.J. Riefenhauser, Patrick Kivlehan",
+      "summary": "Trade with Baltimore Orioles: acquired Steve Clevenger; sent C.J. Riefenhauser, Mark Trumbo, Patrick Kivlehan",
       "players_acquired": [
         {
           "mlbam_id": 502182,
@@ -220299,15 +220299,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 444432,
-          "name": "Mark Trumbo",
-          "war_prior": 0.95,
-          "war_after_move": 1.8,
-          "war_during": 0.95,
-          "war_after_exit": 1.8,
-          "war_charged": 1.8
-        },
-        {
           "mlbam_id": 592677,
           "name": "C.J. Riefenhauser",
           "war_prior": 0.0,
@@ -220315,6 +220306,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 444432,
+          "name": "Mark Trumbo",
+          "war_prior": 0.95,
+          "war_after_move": 1.8,
+          "war_during": 0.95,
+          "war_after_exit": 1.8,
+          "war_charged": 1.8
         },
         {
           "mlbam_id": 623182,
@@ -222039,16 +222039,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-11-16",
       "move_type": "Trade",
-      "summary": "Trade with Texas Rangers: acquired Leonys Martin, Anthony Bass; sent Tom Wilhelmsen, James Jones",
+      "summary": "Trade with Texas Rangers: acquired Anthony Bass, Leonys Martin; sent James Jones, Tom Wilhelmsen",
       "players_acquired": [
-        {
-          "mlbam_id": 547982,
-          "name": "Leonys Martin",
-          "war_prior": 8.73,
-          "war_after_move": 1.03,
-          "war_during": 1.03,
-          "war_after_exit": 1.4
-        },
         {
           "mlbam_id": 542914,
           "name": "Anthony Bass",
@@ -222056,18 +222048,17 @@
           "war_after_move": 0.9,
           "war_during": 0.9,
           "war_after_exit": 3.32
+        },
+        {
+          "mlbam_id": 547982,
+          "name": "Leonys Martin",
+          "war_prior": 8.73,
+          "war_after_move": 1.03,
+          "war_during": 1.03,
+          "war_after_exit": 1.4
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 452666,
-          "name": "Tom Wilhelmsen",
-          "war_prior": 5.48,
-          "war_after_move": -1.24,
-          "war_during": 5.48,
-          "war_after_exit": -1.24,
-          "war_charged": -1.24
-        },
         {
           "mlbam_id": 571825,
           "name": "James Jones",
@@ -222076,6 +222067,15 @@
           "war_during": -1.08,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 452666,
+          "name": "Tom Wilhelmsen",
+          "war_prior": 5.48,
+          "war_after_move": -1.24,
+          "war_during": 5.48,
+          "war_after_exit": -1.24,
+          "war_charged": -1.24
         }
       ],
       "salary_paid": 9000000.0,
@@ -222456,7 +222456,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-11-12",
       "move_type": "Trade",
-      "summary": "Trade with San Diego Padres: acquired Joaqu\u00edn Benoit; sent Enyel De Los Santos, Nelson Ward",
+      "summary": "Trade with San Diego Padres: acquired Joaqu\u00edn Benoit; sent Nelson Ward, Enyel De Los Santos",
       "players_acquired": [
         {
           "mlbam_id": 276542,
@@ -222469,15 +222469,6 @@
       ],
       "players_sent_away": [
         {
-          "mlbam_id": 660853,
-          "name": "Enyel De Los Santos",
-          "war_prior": 0.0,
-          "war_after_move": 0.28,
-          "war_during": 0.0,
-          "war_after_exit": 0.28,
-          "war_charged": 0.28
-        },
-        {
           "mlbam_id": 596131,
           "name": "Nelson Ward",
           "war_prior": 0.0,
@@ -222485,6 +222476,15 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
+        },
+        {
+          "mlbam_id": 660853,
+          "name": "Enyel De Los Santos",
+          "war_prior": 0.0,
+          "war_after_move": 0.28,
+          "war_during": 0.0,
+          "war_after_exit": 0.28,
+          "war_charged": 0.28
         }
       ],
       "salary_paid": null,
@@ -223036,16 +223036,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-11-05",
       "move_type": "Trade",
-      "summary": "Trade with Tampa Bay Rays: acquired C.J. Riefenhauser, Nate Karns, Boog Powell; sent Brad Miller, Logan Morrison, Danny Farquhar",
+      "summary": "Trade with Tampa Bay Rays: acquired Nate Karns, Boog Powell, C.J. Riefenhauser; sent Brad Miller, Danny Farquhar, Logan Morrison",
       "players_acquired": [
-        {
-          "mlbam_id": 592677,
-          "name": "C.J. Riefenhauser",
-          "war_prior": -0.44,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 501992,
           "name": "Nate Karns",
@@ -223061,6 +223053,14 @@
           "war_after_move": -0.07,
           "war_during": -0.07,
           "war_after_exit": -0.51
+        },
+        {
+          "mlbam_id": 592677,
+          "name": "C.J. Riefenhauser",
+          "war_prior": -0.44,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
@@ -223074,15 +223074,6 @@
           "war_charged": 1.51
         },
         {
-          "mlbam_id": 489149,
-          "name": "Logan Morrison",
-          "war_prior": 1.61,
-          "war_after_move": 3.19,
-          "war_during": 1.61,
-          "war_after_exit": 3.19,
-          "war_charged": 3.19
-        },
-        {
           "mlbam_id": 543144,
           "name": "Danny Farquhar",
           "war_prior": 0.38,
@@ -223090,6 +223081,15 @@
           "war_during": 0.38,
           "war_after_exit": 0.74,
           "war_charged": 0.74
+        },
+        {
+          "mlbam_id": 489149,
+          "name": "Logan Morrison",
+          "war_prior": 1.61,
+          "war_after_move": 3.19,
+          "war_during": 1.61,
+          "war_after_exit": 3.19,
+          "war_charged": 3.19
         }
       ],
       "salary_paid": 1047400.0,
@@ -223652,18 +223652,9 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-08-31",
       "move_type": "Trade",
-      "summary": "Trade with Chicago Cubs: sent Justin Ruggiano, Austin Jackson",
+      "summary": "Trade with Chicago Cubs: sent Austin Jackson, Justin Ruggiano",
       "players_acquired": [],
       "players_sent_away": [
-        {
-          "mlbam_id": 448605,
-          "name": "Justin Ruggiano",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.63
-        },
         {
           "mlbam_id": 457706,
           "name": "Austin Jackson",
@@ -223672,6 +223663,15 @@
           "war_during": 0.04,
           "war_after_exit": 0.07,
           "war_charged": 0.07
+        },
+        {
+          "mlbam_id": 448605,
+          "name": "Justin Ruggiano",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.63
         }
       ],
       "salary_paid": null,
@@ -226381,7 +226381,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-07-31",
       "move_type": "Trade",
-      "summary": "Trade with Pittsburgh Pirates: acquired Adrian Sampson, Nick Wells, Jake Brentz, Rob Rasmussen; sent J.A. Happ, Mark Lowe",
+      "summary": "Trade with Pittsburgh Pirates: acquired Adrian Sampson, Jake Brentz, Nick Wells, Rob Rasmussen; sent J.A. Happ, Mark Lowe",
       "players_acquired": [
         {
           "mlbam_id": 592716,
@@ -226392,16 +226392,16 @@
           "war_after_exit": 4.35
         },
         {
-          "mlbam_id": 657101,
-          "name": "Nick Wells",
+          "mlbam_id": 641394,
+          "name": "Jake Brentz",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
           "war_after_exit": 0.0
         },
         {
-          "mlbam_id": 641394,
-          "name": "Jake Brentz",
+          "mlbam_id": 657101,
+          "name": "Nick Wells",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -231330,7 +231330,7 @@
       "team_name": "Seattle Mariners",
       "move_date": "2015-06-03",
       "move_type": "Trade",
-      "summary": "Trade with Arizona Diamondbacks: acquired Vidal Nu\u00f1o, Mark Trumbo; sent Dominic Leone, Gabriel Guerrero, Jack Reinheimer, Welington Castillo",
+      "summary": "Trade with Arizona Diamondbacks: acquired Vidal Nu\u00f1o, Mark Trumbo; sent Welington Castillo, Jack Reinheimer, Dominic Leone, Gabriel Guerrero",
       "players_acquired": [
         {
           "mlbam_id": 573064,
@@ -231351,6 +231351,24 @@
       ],
       "players_sent_away": [
         {
+          "mlbam_id": 456078,
+          "name": "Welington Castillo",
+          "war_prior": 0.0,
+          "war_after_move": 3.4,
+          "war_during": 0.0,
+          "war_after_exit": 3.4,
+          "war_charged": 3.4
+        },
+        {
+          "mlbam_id": 595373,
+          "name": "Jack Reinheimer",
+          "war_prior": 0.0,
+          "war_after_move": -0.11,
+          "war_during": 0.0,
+          "war_after_exit": -0.11,
+          "war_charged": -0.11
+        },
+        {
           "mlbam_id": 608678,
           "name": "Dominic Leone",
           "war_prior": 1.39,
@@ -231367,24 +231385,6 @@
           "war_during": 0.0,
           "war_after_exit": 0.0,
           "war_charged": 0.0
-        },
-        {
-          "mlbam_id": 595373,
-          "name": "Jack Reinheimer",
-          "war_prior": 0.0,
-          "war_after_move": -0.11,
-          "war_during": 0.0,
-          "war_after_exit": -0.11,
-          "war_charged": -0.11
-        },
-        {
-          "mlbam_id": 456078,
-          "name": "Welington Castillo",
-          "war_prior": 0.0,
-          "war_after_move": 3.4,
-          "war_during": 0.0,
-          "war_after_exit": 3.4,
-          "war_charged": 3.4
         }
       ],
       "salary_paid": 7965800.0,
@@ -248652,16 +248652,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2014-07-31",
       "move_type": "Trade",
-      "summary": "Trade with San Diego Padres: acquired Chris Denorfia, Austin Jackson; sent Stephen Kohlscheen, Abraham Almonte, Nick Franklin",
+      "summary": "Trade with Detroit Tigers: acquired Austin Jackson, Chris Denorfia; sent Nick Franklin, Stephen Kohlscheen, Abraham Almonte",
       "players_acquired": [
-        {
-          "mlbam_id": 456121,
-          "name": "Chris Denorfia",
-          "war_prior": 10.91,
-          "war_after_move": -0.18,
-          "war_during": -0.18,
-          "war_after_exit": -0.06
-        },
         {
           "mlbam_id": 457706,
           "name": "Austin Jackson",
@@ -248669,9 +248661,26 @@
           "war_after_move": 1.42,
           "war_during": 1.42,
           "war_after_exit": 0.3
+        },
+        {
+          "mlbam_id": 456121,
+          "name": "Chris Denorfia",
+          "war_prior": 10.91,
+          "war_after_move": -0.18,
+          "war_during": -0.18,
+          "war_after_exit": -0.06
         }
       ],
       "players_sent_away": [
+        {
+          "mlbam_id": 545338,
+          "name": "Nick Franklin",
+          "war_prior": 2.28,
+          "war_after_move": 0.0,
+          "war_during": 2.28,
+          "war_after_exit": 0.0,
+          "war_charged": -0.86
+        },
         {
           "mlbam_id": 518898,
           "name": "Stephen Kohlscheen",
@@ -248685,19 +248694,10 @@
           "mlbam_id": 501659,
           "name": "Abraham Almonte",
           "war_prior": 0.23,
-          "war_after_move": 0.25,
-          "war_during": 0.23,
-          "war_after_exit": 0.25,
-          "war_charged": 0.25
-        },
-        {
-          "mlbam_id": 545338,
-          "name": "Nick Franklin",
-          "war_prior": 2.28,
           "war_after_move": 0.0,
-          "war_during": 2.28,
+          "war_during": 0.23,
           "war_after_exit": 0.0,
-          "war_charged": -0.86
+          "war_charged": 0.25
         }
       ],
       "salary_paid": 7700000.0,
@@ -248711,11 +248711,11 @@
       "war_prior_sent": 2.51,
       "war_after_exit_acquired": 0.24,
       "salary_source": "bref",
-      "counterparty": "San Diego Padres",
-      "counterparty_id": 135,
+      "counterparty": "Detroit Tigers",
+      "counterparty_id": 116,
       "acquisition_channel": "trade",
-      "deal_archetype": "deadline_add",
-      "talent_grade": 0.99,
+      "deal_archetype": "deadline_add_hit",
+      "talent_grade": 1.24,
       "talent_per_control_year": null,
       "ledger_grade": 2220000.0,
       "control_years_remaining": null,
@@ -280577,19 +280577,11 @@
       "team_name": "Seattle Mariners",
       "move_date": "2012-07-31",
       "move_type": "Trade",
-      "summary": "Trade with Los Angeles Dodgers: acquired Leon Landry, Logan Bawcom, Eric Thames; sent Brandon League, Steve Delabar",
+      "summary": "Trade with Los Angeles Dodgers: acquired Leon Landry, Eric Thames, Logan Bawcom; sent Steve Delabar, Brandon League",
       "players_acquired": [
         {
           "mlbam_id": 518914,
           "name": "Leon Landry",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0
-        },
-        {
-          "mlbam_id": 594747,
-          "name": "Logan Bawcom",
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
@@ -280602,18 +280594,17 @@
           "war_after_move": 0.0,
           "war_during": 0.0,
           "war_after_exit": 2.46
+        },
+        {
+          "mlbam_id": 594747,
+          "name": "Logan Bawcom",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 434181,
-          "name": "Brandon League",
-          "war_prior": 0.71,
-          "war_after_move": 0.25,
-          "war_during": 0.71,
-          "war_after_exit": 0.25,
-          "war_charged": 0.25
-        },
         {
           "mlbam_id": 447755,
           "name": "Steve Delabar",
@@ -280622,6 +280613,15 @@
           "war_during": 0.19,
           "war_after_exit": 0.0,
           "war_charged": 0.53
+        },
+        {
+          "mlbam_id": 434181,
+          "name": "Brandon League",
+          "war_prior": 0.71,
+          "war_after_move": 0.25,
+          "war_during": 0.71,
+          "war_after_exit": 0.25,
+          "war_charged": 0.25
         }
       ],
       "salary_paid": null,
@@ -287379,16 +287379,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2012-01-23",
       "move_type": "Trade",
-      "summary": "Trade with New York Yankees: acquired Hector Noes\u00ed, Jesus Montero; sent Jose Campos, Michael Pineda",
+      "summary": "Trade with New York Yankees: acquired Jesus Montero, Hector Noes\u00ed; sent Michael Pineda, Jose Campos",
       "players_acquired": [
-        {
-          "mlbam_id": 456051,
-          "name": "Hector Noes\u00ed",
-          "war_prior": 0.17,
-          "war_after_move": -1.32,
-          "war_during": -1.32,
-          "war_after_exit": -1.25
-        },
         {
           "mlbam_id": 524968,
           "name": "Jesus Montero",
@@ -287396,18 +287388,17 @@
           "war_after_move": -1.01,
           "war_during": -1.01,
           "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 456051,
+          "name": "Hector Noes\u00ed",
+          "war_prior": 0.17,
+          "war_after_move": -1.32,
+          "war_during": -1.32,
+          "war_after_exit": -1.25
         }
       ],
       "players_sent_away": [
-        {
-          "mlbam_id": 553883,
-          "name": "Jose Campos",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
-          "war_after_exit": 0.0,
-          "war_charged": 0.0
-        },
         {
           "mlbam_id": 501381,
           "name": "Michael Pineda",
@@ -287416,6 +287407,15 @@
           "war_during": 2.23,
           "war_after_exit": 6.16,
           "war_charged": 6.16
+        },
+        {
+          "mlbam_id": 553883,
+          "name": "Jose Campos",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
+          "war_after_exit": 0.0,
+          "war_charged": 0.0
         }
       ],
       "salary_paid": 1966200.0,
@@ -294189,16 +294189,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2011-07-30",
       "move_type": "Trade",
-      "summary": "Trade with Detroit Tigers: acquired Charlie Furbush, Casper Wells; sent David Pauley, Doug Fister",
+      "summary": "Trade with Detroit Tigers: acquired Casper Wells, Charlie Furbush; sent David Pauley, Doug Fister",
       "players_acquired": [
-        {
-          "mlbam_id": 518703,
-          "name": "Charlie Furbush",
-          "war_prior": 0.0,
-          "war_after_move": 1.26,
-          "war_during": 1.26,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 489413,
           "name": "Casper Wells",
@@ -294206,6 +294198,14 @@
           "war_after_move": 1.77,
           "war_during": 1.77,
           "war_after_exit": -1.25
+        },
+        {
+          "mlbam_id": 518703,
+          "name": "Charlie Furbush",
+          "war_prior": 0.0,
+          "war_after_move": 1.26,
+          "war_during": 1.26,
+          "war_after_exit": 0.0
         }
       ],
       "players_sent_away": [
@@ -306223,16 +306223,8 @@
       "team_name": "Seattle Mariners",
       "move_date": "2010-07-09",
       "move_type": "Trade",
-      "summary": "Trade with Texas Rangers: acquired Blake Beavan, Josh Lueke, Matt Lawson, Justin Smoak; sent Mark Lowe, Cliff Lee",
+      "summary": "Trade with Texas Rangers: acquired Josh Lueke, Matt Lawson, Blake Beavan, Justin Smoak; sent Mark Lowe, Cliff Lee",
       "players_acquired": [
-        {
-          "mlbam_id": 518444,
-          "name": "Blake Beavan",
-          "war_prior": 0.0,
-          "war_after_move": 1.65,
-          "war_during": 1.65,
-          "war_after_exit": 0.0
-        },
         {
           "mlbam_id": 518961,
           "name": "Josh Lueke",
@@ -306247,6 +306239,14 @@
           "war_prior": 0.0,
           "war_after_move": 0.0,
           "war_during": 0.0,
+          "war_after_exit": 0.0
+        },
+        {
+          "mlbam_id": 518444,
+          "name": "Blake Beavan",
+          "war_prior": 0.0,
+          "war_after_move": 1.65,
+          "war_during": 1.65,
           "war_after_exit": 0.0
         },
         {
@@ -316581,14 +316581,14 @@
       "team_name": "Seattle Mariners",
       "move_date": "2009-07-29",
       "move_type": "Trade",
-      "summary": "Trade with Cincinnati Reds: acquired Robert Manuel, Jack Wilson, Ian Snell; sent Wladimir Balentien, Ronny Cedeno, Jeff Clement",
+      "summary": "Trade with Pittsburgh Pirates: acquired Ian Snell, Jack Wilson, Robert Manuel; sent Wladimir Balentien, Jeff Clement, Ronny Cedeno",
       "players_acquired": [
         {
-          "mlbam_id": 490008,
-          "name": "Robert Manuel",
-          "war_prior": 0.0,
-          "war_after_move": 0.0,
-          "war_during": 0.0,
+          "mlbam_id": 430636,
+          "name": "Ian Snell",
+          "war_prior": 3.76,
+          "war_after_move": -0.3,
+          "war_during": -0.3,
           "war_after_exit": 0.0
         },
         {
@@ -316600,11 +316600,11 @@
           "war_after_exit": -0.87
         },
         {
-          "mlbam_id": 430636,
-          "name": "Ian Snell",
-          "war_prior": 3.76,
-          "war_after_move": -0.3,
-          "war_during": -0.3,
+          "mlbam_id": 490008,
+          "name": "Robert Manuel",
+          "war_prior": 0.0,
+          "war_after_move": 0.0,
+          "war_during": 0.0,
           "war_after_exit": 0.0
         }
       ],
@@ -316613,28 +316613,28 @@
           "mlbam_id": 434605,
           "name": "Wladimir Balentien",
           "war_prior": -0.51,
-          "war_after_move": 0.78,
-          "war_during": -0.51,
-          "war_after_exit": 0.78,
-          "war_charged": 0.78
-        },
-        {
-          "mlbam_id": 430592,
-          "name": "Ronny Cedeno",
-          "war_prior": 0.0,
           "war_after_move": 0.0,
-          "war_during": 0.0,
+          "war_during": -0.51,
           "war_after_exit": 0.0,
-          "war_charged": 1.93
+          "war_charged": 0.78
         },
         {
           "mlbam_id": 459943,
           "name": "Jeff Clement",
           "war_prior": -0.25,
-          "war_after_move": 0.0,
+          "war_after_move": -0.99,
           "war_during": -0.25,
-          "war_after_exit": 0.0,
+          "war_after_exit": -0.99,
           "war_charged": -0.99
+        },
+        {
+          "mlbam_id": 430592,
+          "name": "Ronny Cedeno",
+          "war_prior": 0.0,
+          "war_after_move": 1.93,
+          "war_during": 0.0,
+          "war_after_exit": 1.93,
+          "war_charged": 1.93
         }
       ],
       "salary_paid": 18900000.0,
@@ -316648,11 +316648,11 @@
       "war_prior_sent": -0.76,
       "war_after_exit_acquired": -0.87,
       "salary_source": "bref",
-      "counterparty": "Cincinnati Reds",
-      "counterparty_id": 113,
+      "counterparty": "Pittsburgh Pirates",
+      "counterparty_id": 134,
       "acquisition_channel": "trade",
       "deal_archetype": "deadline_add_hit",
-      "talent_grade": 2.04,
+      "talent_grade": 1.88,
       "talent_per_control_year": null,
       "ledger_grade": 3660000.0,
       "control_years_remaining": null,
